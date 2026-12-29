@@ -1,0 +1,106 @@
+[
+{
+  "model": "articles.article",
+  "pk": 1,
+  "fields": {
+    "title": "Cara Foto Produk Menarik dengan HP untuk UMKM",
+    "category": "pemasaran",
+    "summary": "Panduan praktis memotret produk dengan hasil rapi dan profesional hanya bermodalkan kamera smartphone dan cahaya alami.",
+    "content": "Foto produk adalah kesan pertama bagi calon pembeli di etalase digital. Anda tidak perlu kamera mahal untuk menghasilkan foto yang profesional.\r\n\r\nLangkah praktis:\r\n1. Gunakan cahaya alami di dekat jendela pada pagi atau sore hari.\r\n2. Hindari penggunaan flash langsung karena membuat warna produk berubah dan memunculkan bayangan keras.\r\n3. Gunakan latar belakang polos (karton putih, kayu, atau kain netral) agar fokus pembeli hanya pada produk.\r\n4. Aktifkan garis grid di kamera HP untuk menjaga komposisi tetap simetris.\r\n5. Ambil beberapa sudut: tampak depan, sudut 45 derajat, dan foto detail tekstur produk.",
+    "thumbnail": "articles/WhatsApp_Image_2026-12-29_at_10.06.32.jpeg",
+    "author": "Tim UMKM Academy",
+    "created_at": "2026-12-29T02:59:42Z"
+  }
+},
+{
+  "model": "articles.article",
+  "pk": 2,
+  "fields": {
+    "title": "Strategi Menentukan Harga Jual yang Tepat & Menguntungkan",
+    "category": "pemasaran",
+    "summary": "​Cara mudah menghitung HPP dan menentukan margin keuntungan yang sehat agar penjualan ramai dan usaha tidak merugi.",
+    "content": "Banyak pelaku UMKM menetapkan harga hanya dengan menebak atau mengikuti kompetitor tanpa menghitung modal sebenarnya. Akibatnya, penjualan ramai tetapi keuntungan tidak terasa.\r\n\r\nRumus sederhana:\r\n1. Hitung HPP (Harga Pokok Penjualan): bahan baku + kemasan + ongkos produksi/tenaga kerja + biaya operasional kecil (gas/listrik).\r\n2. Tentukan margin keuntungan yang sehat (umumnya 20%–40% untuk produk ritel/makanan, atau lebih tinggi untuk produk kerajinan).\r\n3. Rumus: Harga Jual = HPP + (HPP x Persentase Margin).\r\n4. Bandingkan dengan harga pasar di sekitar Anda, lalu tonjolkan nilai tambah produk (kualitas bahan, kemasan rapi, atau pelayanan cepat).",
+    "thumbnail": "articles/WhatsApp_Image_2026-12-29_at_10.06.31.jpeg",
+    "author": "Tim UMKM Academy",
+    "created_at": "2026-12-29T02:59:42Z"
+  }
+},
+{
+  "model": "articles.article",
+  "pk": 3,
+  "fields": {
+    "title": "Tips Optimasi Promosi Melalui WhatsApp Business",
+    "category": "pemasaran",
+    "summary": "Memaksimalkan fitur katalog, pesan otomatis dan label pelanggan di wa bussines untuk mempercepat closing pesanan",
+    "content": "WhatsApp Business adalah alat jualan paling dekat dengan pelanggan di Indonesia. Jika dioptimalkan, setiap klik dari Galeri UMKM Academy bisa lebih mudah berubah menjadi pesanan.\r\n\r\nFitur wajib yang harus diaktifkan:\r\n1. Profil Bisnis Lengkap: isi nama usaha, alamat, jam operasional, dan deskripsi singkat.\r\n2. Katalog Produk: unggah foto produk terbaik lengkap dengan harga agar pembeli tidak perlu terus bertanya.\r\n3. Pesan Sambutan Otomatis (Greeting Message): berikan sapaan ramah dan format pemesanan singkat.\r\n4. Label Pelanggan: pisahkan chat berdasarkan status (Baru Tanya, Menunggu Pembayaran, Lunas, Selesai) agar tidak ada pesanan yang terlewat.\r\n5. Status WhatsApp: unggah testimoni dan foto pesanan harian secara konsisten.",
+    "thumbnail": "articles/WhatsApp_Image_2026-12-29_at_10.06.30.jpeg",
+    "author": "Tim UMKM Academy",
+    "created_at": "2026-12-29T03:17:43Z"
+  }
+},
+{
+  "model": "articles.article",
+  "pk": 4,
+  "fields": {
+    "title": "Dasar Branding: Membuat Nama & Logo Usaha Mudah Diingat",
+    "category": "pemasaran",
+    "summary": "​Langkah awal memilih nama, warna, dan logo yang konsisten agar produk UMKM lebih dikenal dan dipercaya pembeli.",
+    "content": "Branding bukan sekadar logo keren, melainkan bagaimana pelanggan mengingat dan mempercayai usaha Anda.\r\n\r\nTips membangun branding awal:\r\n1. Pilih nama usaha yang singkat, mudah diucapkan, dan menggambarkan produk atau keunikan Anda.\r\n2. Gunakan maksimal 2–3 warna utama yang konsisten pada logo, kemasan, dan postingan media sosial.\r\n3. Pastikan logo tetap jelas terbaca meskipun diperkecil untuk foto profil WhatsApp atau stiker kemasan.\r\n4. Ceritakan kisah singkat di balik usaha Anda pada deskripsi profil UMKM Academy agar terasa lebih dekat dengan pembeli.",
+    "thumbnail": "articles/WhatsApp_Image_2026-12-29_at_10.06.29.jpeg",
+    "author": "Tim UMKM Academy",
+    "created_at": "2026-12-29T02:59:42Z"
+  }
+},
+{
+  "model": "articles.article",
+  "pk": 5,
+  "fields": {
+    "title": "Cara Menulis Deskripsi Produk yang Bikin Pembeli Yakin",
+    "category": "pemasaran",
+    "summary": "Struktur penulisan deskripsi produk yang jelas dan persuasif untuk mengubah pengunjung galeri menjadi pembeli.",
+    "content": "Foto yang bagus menarik perhatian, tetapi deskripsi yang jelas adalah penentu apakah pengunjung jadi membeli atau pergi.\r\n\r\nStruktur deskripsi produk yang efektif:\r\n1. Kalimat Pembuka: sebutkan keunggulan utama produk dalam satu kalimat.\r\n2. Spesifikasi Lengkap: ukuran, berat bersih, varian rasa/warna, dan bahan utama.\r\n3. Manfaat untuk Pembeli: jelaskan mengapa produk ini cocok untuk kebutuhan mereka.\r\n4. Informasi Pengiriman/Penyimpanan: daya tahan produk, saran penyimpanan, atau estimasi pre-order.\r\n5. Ajakan Bertindak (Call to Action): tutup dengan kalimat ramah seperti 'Klik tombol WhatsApp untuk pesan sekarang!'.",
+    "thumbnail": "articles/WhatsApp_Image_2026-12-29_at_10.06.29.jpeg_.jpeg",
+    "author": "Tim UMKM Academy",
+    "created_at": "2026-12-29T02:59:42Z"
+  }
+},
+{
+  "model": "articles.article",
+  "pk": 6,
+  "fields": {
+    "title": "Pembukuan Sederhana Harian untuk Pemula",
+    "category": "pemasaran",
+    "summary": "​Tips memisahkan uang pribadi dan usaha serta mencatat pemasukan dan pengeluaran harian dengan format 4 kolom yang mudah.",
+    "content": "Kesalahan paling umum pada usaha kecil adalah mencampur uang pribadi dengan uang usaha. Dengan pembukuan sederhana, Anda bisa tahu apakah usaha benar-benar untung setiap bulan.\r\n\r\nLangkah mudah memulai:\r\n1. Pisahkan rekening atau dompet uang usaha dari uang belanja pribadi.\r\n2. Catat setiap pemasukan dan pengeluaran di hari yang sama (bisa di buku tulis atau spreadsheet).\r\n3. Gunakan format 4 kolom: Tanggal, Keterangan, Uang Masuk, Uang Keluar.\r\n4. Lakukan rekap setiap akhir minggu dan akhir bulan untuk melihat produk mana yang paling laris.",
+    "thumbnail": "articles/WhatsApp_Image_2026-12-29_at_10.06.25.jpeg",
+    "author": "Tim UMKM Academy",
+    "created_at": "2026-12-29T02:59:42Z"
+  }
+},
+{
+  "model": "articles.article",
+  "pk": 7,
+  "fields": {
+    "title": "Pentingnya Kemasan (Packaging) yang Aman & Menarik",
+    "category": "pemasaran",
+    "summary": "Panduan memilih kemasan yang melindungi produk saat pengiriman sekaligus menjadi media promosi gratis bagi usaha Anda.",
+    "content": "Kemasan memiliki dua fungsi utama: melindungi produk sampai ke tangan pembeli dan menjadi media promosi gratis.\r\n\r\nHal yang perlu diperhatikan:\r\n1. Sesuaikan jenis kemasan dengan sifat produk (kedap udara untuk makanan ringan, bubble wrap untuk barang mudah pecah).\r\n2. Tempelkan stiker logo dan nomor WhatsApp pada kemasan agar pembeli mudah memesan kembali (repeat order).\r\n3. Jaga kebersihan dan kerapian segel kemasan.\r\n4. Jika memungkinkan, selipkan kartu ucapan terima kasih kecil untuk meningkatkan kepuasan pelanggan.",
+    "thumbnail": "articles/WhatsApp_Image_2026-12-29_at_10.06.35.jpeg",
+    "author": "Tim UMKM Academy",
+    "created_at": "2026-12-29T02:59:42Z"
+  }
+},
+{
+  "model": "articles.article",
+  "pk": 8,
+  "fields": {
+    "title": "Tips Pelayanan Pelanggan Agar Pembeli Kembali Lagi",
+    "category": "pemasaran",
+    "summary": "Kebiasaan pelayanan ramah dan responsif untuk membangun kepercayaan serta mendorong pelanggan melakukan repeat order.",
+    "content": "Mendapatkan pelanggan baru membutuhkan usaha lebih besar dibandingkan menjaga pelanggan lama. Pelayanan yang ramah membuat pembeli merasa dihargai dan mau merekomendasikan usaha Anda.\r\n\r\nKebiasaan pelayanan yang baik:\r\n1. Balas pesan calon pembeli secepat mungkin dengan bahasa yang sopan dan jelas.\r\n2. Kirimkan foto produk sebelum dikemas atau dikirim agar pembeli merasa tenang.\r\n3. Tanggapi komplain dengan kepala dingin, dengarkan masalahnya, dan berikan solusi yang adil.\r\n4. Sesekali berikan promo khusus atau bonus kecil bagi pelanggan yang sudah sering berbelanja.",
+    "thumbnail": "articles/pelayanan.jpeg",
+    "author": "Tim UMKM Academy",
+    "created_at": "2026-12-29T03:20:17Z"
+  }
+}
+]
