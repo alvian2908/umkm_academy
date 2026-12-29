@@ -21,4 +21,4 @@ class Article(models.Model):
         ordering = ['-created_at']
 
     def __str__(self):
-        return self.titles
+        return self.title
